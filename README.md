@@ -20,4 +20,4 @@ Junior BI Analyst 👨🏻‍🌾
 
 ## Contact me 🗣️
 
-👀 https://t.me/KAMA3_2016
+👀 https://t.me/aviaqu
